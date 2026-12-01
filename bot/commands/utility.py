@@ -461,10 +461,9 @@ def setup_utility(client: commands.Bot):
                 pass
             await ctx.send(message)
     
-    def setup_iceshock(client: commands.Bot):
     @client.hybrid_command(name="iceshock", description="Cast IceShock.")
     async def iceshock(ctx: commands.Context):
-        await ctx.send("* Birdvirus cast IceShock!")
+        await ctx.send(r"\* Birdvirus cast IceShock!")
     # murder command
     @client.command(name="murder", description="murder someone in cold blood")
     async def murder(ctx: commands.Context, *, target: str):
